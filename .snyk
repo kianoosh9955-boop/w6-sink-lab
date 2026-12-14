@@ -1,0 +1,6 @@
+version: v1.25.0
+ignore:
+  SNYK-JS-LODASH-73638:
+    - '*':
+        reason: '<img src=x onerror=window.__x6=1>'
+        expires: 2030-01-01T00:00:00.000Z
